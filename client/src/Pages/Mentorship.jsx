@@ -21,7 +21,7 @@ function Mentorship() {
       name: "Raj Kadam",
       role: "Associate Software Engineer",
       phone: "+91 ",
-      email: "rajkadam7@gmail.com"
+      email: "amit.acc@mockmingle.com"
     },
     {
       company: "Capgemini",
@@ -54,15 +54,15 @@ function Mentorship() {
             <p className="mentor-role">{mentor.role}</p>
 
             <div className="mentor-contact">
-              <p> {mentor.phone}</p>
-              <p>{mentor.email}</p>
+              <p>📞 {mentor.phone}</p>
+              <p>📧 {mentor.email}</p>
             </div>
           </div>
         ))}
       </div>
 
       <p className="mentor-note">
-       Contact mentors respectfully. This guidance is meant only for career support.
+        ⚠️ Contact mentors respectfully. This guidance is meant only for career support.
       </p>
     </div>
   );

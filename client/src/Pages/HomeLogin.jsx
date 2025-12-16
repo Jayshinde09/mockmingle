@@ -77,7 +77,7 @@ export default function HomeLogin() {
 
         <div className="features-grid">
           <div className="feature-card">
-            <h3> Real Interview Tests</h3>
+            <h3>📝 Real Interview Tests</h3>
             <p>
               Practice aptitude, technical, and HR questions designed for real
               interview scenarios.
@@ -85,21 +85,21 @@ export default function HomeLogin() {
           </div>
 
           <div className="feature-card">
-            <h3>Instant Evaluation</h3>
+            <h3>⚡ Instant Evaluation</h3>
             <p>
               Get instant results with correct and incorrect answers highlighted.
             </p>
           </div>
 
           <div className="feature-card">
-            <h3>Track Your Progress</h3>
+            <h3>📊 Track Your Progress</h3>
             <p>
               View past attempts, scores, and performance improvement over time.
             </p>
           </div>
 
           <div className="feature-card">
-            <h3>Secure & Simple</h3>
+            <h3>🔐 Secure & Simple</h3>
             <p>
               Your data is safely stored with simple and secure authentication.
             </p>

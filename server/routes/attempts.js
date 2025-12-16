@@ -3,6 +3,9 @@ const router = express.Router();
 const Attempt = require('../models/Attempt');
 const Question = require('../models/Question');
 
+/**
+ * SAVE ATTEMPT
+ */
 router.post('/', async (req, res) => {
   try {
     const { userId, testId, answers } = req.body;
@@ -31,6 +34,9 @@ router.post('/', async (req, res) => {
   }
 });
 
+/**
+ * ✅ GET ALL ATTEMPTS OF A USER  (THIS WAS MISSING)
+ */
 router.get('/', async (req, res) => {
   try {
     const { userId } = req.query;
@@ -47,6 +53,9 @@ router.get('/', async (req, res) => {
   }
 });
 
+/**
+ * GET SINGLE ATTEMPT DETAILS
+ */
 router.get('/:attemptId', async (req, res) => {
   try {
     const attempt = await Attempt.findById(req.params.attemptId);
